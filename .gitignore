@@ -1,0 +1,8 @@
+# 模型文件太大 (232MB > GitHub 100MB 限制), 用 download_model.py 下载
+model.int8.onnx
+tokens.txt
+
+# 运行产物
+run.log
+__pycache__/
+*.pyc
